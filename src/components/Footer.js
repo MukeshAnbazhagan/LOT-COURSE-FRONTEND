@@ -63,7 +63,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-700 pt-8 text-center text-sm text-gray-400">
-          <p>&copy; 2024 LOT Platform. All rights reserved.</p>
+          <p>&copy; 2026 LOT Platform. created by mukesh anbazhagan</p>
         </div>
       </div>
     </footer>
